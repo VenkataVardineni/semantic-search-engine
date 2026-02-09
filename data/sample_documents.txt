@@ -1,0 +1,11 @@
+Python is a high-level programming language known for its simplicity and readability.
+Machine learning is a subset of artificial intelligence that enables computers to learn from data.
+Natural language processing helps computers understand and process human language.
+Vector databases store high-dimensional vectors for efficient similarity search.
+Semantic search uses meaning and context rather than just keywords to find relevant information.
+Sentence Transformers encode text into dense vector representations for semantic similarity.
+FAISS is a library for efficient similarity search and clustering of dense vectors.
+Information retrieval is the process of finding relevant documents from a large collection.
+Embeddings are numerical representations of text that capture semantic meaning.
+Retrieval-augmented generation combines search with language models for better answers.
+
